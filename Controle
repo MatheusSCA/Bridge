@@ -1,0 +1,19 @@
+public abstract class Controle {
+    protected Player player;
+    
+    public Controle(Player player) {
+        this.player = player;
+    }
+    
+    public void ligar() {
+        player.play();
+    }
+    
+    public void desligar() {
+        player.pause();
+    }
+    
+    public void status() {
+        System.out.println("Status: " + player.getStatus());
+    }
+}
